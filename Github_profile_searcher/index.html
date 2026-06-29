@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Searcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="app-title">GitHub Profile Searcher</h1>
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" placeholder="Enter GitHub username..." autofocus>
+      <button id="searchBtn">Search</button>
+    </div>
+    <div id="profileContainer">
+      <div class="profile-card hidden" id="profileCard">
+        <div class="card-header">
+          <img id="avatar" src="" alt="avatar">
+          <div class="header-info">
+            <h2 id="name">User Name</h2>
+            <a id="usernameLink" href="#" target="_blank">@username</a>
+            <p id="bio">User bio goes here</p>
+          </div>
+        </div>
+        <p class="join-date" id="joinDate">Joined: </p>
+        <div class="stats-grid">
+          <div><span id="repos">0</span> Repos</div>
+          <div><span id="followers">0</span> Followers</div>
+          <div><span id="following">0</span> Following</div>
+        </div>
+        <div class="details-grid">
+          <div class="detail-item"><span class="icon">📍</span> <span id="location">Not available</span></div>
+          <div class="detail-item"><span class="icon">🔗</span> <a id="blogLink" href="#" target="_blank">Blog</a></div>
+          <div class="detail-item"><span class="icon">🐦</span> <a id="twitterLink" href="#" target="_blank">Twitter</a></div>
+          <div class="detail-item"><span class="icon">🏢</span> <span id="company">Not available</span></div>
+        </div>
+      </div>
+      <div id="loadingState" class="loading hidden">Loading...</div>
+      <div id="errorState" class="error hidden">User not found</div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
